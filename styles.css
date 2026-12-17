@@ -1388,6 +1388,259 @@ textarea:focus-visible {
   transform: translateY(0);
 }
 
+/* Two-Up Real Photo Spread in The Vibe */
+.vibe-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.vibe-photo-pair .vibe-photo img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.vibe-photo-pair .vibe-photo--offset {
+  margin-top: 1.75rem;
+}
+
+/* ==========================================================================
+   Real Photos & Community Gallery Section
+   ========================================================================== */
+
+.gallery-section {
+  background-color: var(--bg-deep);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.gallery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.gallery-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+  -webkit-overflow-scrolling: touch;
+}
+
+.gallery-tab {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.52rem 1rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.gallery-tab:hover {
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+  background-color: rgba(246, 239, 230, 0.05);
+}
+
+.gallery-tab.is-active {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: #16100b;
+}
+
+.gallery-feature {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.gallery-feature.is-hidden {
+  display: none;
+}
+
+.gallery-feature-btn {
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.gallery-feature-btn img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.gallery-feature-btn:hover img {
+  transform: scale(1.03);
+}
+
+.gallery-feature-copy {
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.gallery-feature-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  margin: 0 0 0.65rem;
+  color: var(--ink-primary);
+}
+
+.gallery-feature-copy p {
+  margin: 0 0 1.25rem;
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.gallery-card {
+  position: relative;
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--bg-surface);
+  aspect-ratio: 3 / 4;
+  text-align: left;
+  display: block;
+  width: 100%;
+  transition: transform 0.3s var(--ease-out), border-color 0.25s ease;
+}
+
+.gallery-card.is-hidden {
+  display: none;
+}
+
+.gallery-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-card-cap {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2.25rem 0.85rem 0.75rem;
+  background: linear-gradient(180deg, rgba(17, 13, 11, 0) 0%, rgba(17, 13, 11, 0.88) 100%);
+  color: var(--ink-primary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* Lightbox Photo Viewer */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background-color: rgba(8, 6, 5, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.lightbox-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-dialog {
+  width: min(860px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.lightbox-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--ink-secondary);
+  font-size: 0.86rem;
+}
+
+.lightbox-stage {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-stage img {
+  max-height: 74vh;
+  max-width: 100%;
+  width: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-soft);
+  object-fit: contain;
+}
+
+.lightbox-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.lightbox-caption {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-primary);
+  text-align: center;
+  flex: 1;
+}
+
 /* Scroll Reveal */
 .reveal {
   opacity: 0;
@@ -1429,8 +1682,13 @@ textarea:focus-visible {
   .menu-groups,
   .platter-feature,
   .nights-grid,
-  .visit-grid {
+  .visit-grid,
+  .gallery-feature {
     grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .rating-grid {
@@ -1476,6 +1734,15 @@ textarea:focus-visible {
   .platter-includes,
   .form-grid {
     grid-template-columns: 1fr;
+  }
+
+  .vibe-photo-pair .vibe-photo--offset {
+    margin-top: 1rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
   }
 
   .header-actions .btn {

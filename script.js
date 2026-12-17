@@ -325,6 +325,113 @@
     }
   }
 
+  // Interactive Photo Gallery & Lightbox Viewer
+  function initGalleryAndLightbox() {
+    const tabList = document.getElementById('gallery-tabs');
+    const items = Array.from(document.querySelectorAll('[data-gallery-item]'));
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightbox-img');
+    const lbCap = document.getElementById('lightbox-caption');
+    const lbCounter = document.getElementById('lightbox-counter');
+    const lbClose = document.getElementById('lightbox-close');
+    const lbPrev = document.getElementById('lightbox-prev');
+    const lbNext = document.getElementById('lightbox-next');
+
+    if (tabList) {
+      const tabs = tabList.querySelectorAll('.gallery-tab');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-gallery-filter');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          items.forEach((item) => {
+            const cat = item.getAttribute('data-gallery-cat');
+            item.classList.toggle('is-hidden', filter !== 'all' && cat !== filter);
+          });
+        });
+      });
+    }
+
+    if (!lightbox || !lbImg) return;
+
+    let visibleSlides = [];
+    let currentIndex = 0;
+
+    function collectVisibleSlides() {
+      return items
+        .filter((item) => !item.classList.contains('is-hidden'))
+        .map((item) => {
+          const img = item.querySelector('img');
+          const trigger = item.matches('[data-lightbox-trigger]')
+            ? item
+            : item.querySelector('[data-lightbox-trigger]');
+          return {
+            item,
+            src: img ? img.currentSrc || img.src : trigger?.getAttribute('data-src') || '',
+            alt: img ? img.alt : '',
+            caption: trigger?.getAttribute('data-caption') || (img ? img.alt : '')
+          };
+        });
+    }
+
+    function renderSlide() {
+      const slide = visibleSlides[currentIndex];
+      if (!slide) return;
+      lbImg.src = slide.src;
+      lbImg.alt = slide.alt;
+      if (lbCap) lbCap.textContent = slide.caption;
+      if (lbCounter) lbCounter.textContent = `${currentIndex + 1} / ${visibleSlides.length}`;
+    }
+
+    function openLightbox(targetItem) {
+      visibleSlides = collectVisibleSlides();
+      const idx = visibleSlides.findIndex((s) => s.item === targetItem);
+      currentIndex = idx >= 0 ? idx : 0;
+      renderSlide();
+      lightbox.classList.add('is-open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      if (lbClose) lbClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function stepSlide(delta) {
+      if (!visibleSlides.length) return;
+      currentIndex = (currentIndex + delta + visibleSlides.length) % visibleSlides.length;
+      renderSlide();
+    }
+
+    document.querySelectorAll('[data-lightbox-trigger]').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const hostItem = trigger.closest('[data-gallery-item]');
+        if (hostItem) openLightbox(hostItem);
+      });
+    });
+
+    if (lbClose) lbClose.addEventListener('click', closeLightbox);
+    if (lbPrev) lbPrev.addEventListener('click', () => stepSlide(-1));
+    if (lbNext) lbNext.addEventListener('click', () => stepSlide(1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('is-open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') stepSlide(-1);
+      if (e.key === 'ArrowRight') stepSlide(1);
+    });
+  }
+
   // Subtle scroll reveal
   function initScrollReveal() {
     const items = document.querySelectorAll('.reveal');
@@ -360,5 +467,6 @@
   initSaucePicker();
   initCopyAddress();
   initInquiryModal();
+  initGalleryAndLightbox();
   initScrollReveal();
 })();

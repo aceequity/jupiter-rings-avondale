@@ -81,8 +81,9 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#vibe">The Vibe</a>
         <a href="#menu">Menu</a>
-        <a href="#nights">Nights &amp; Events</a>
-        <a href="#visit">Hours &amp; Visit</a>
+        <a href="#nights">Nights</a>
+        <a href="#gallery">Photos</a>
+        <a href="#visit">Visit</a>
       </nav>
 
       <div class="header-actions">
@@ -115,6 +116,7 @@
           <a href="#vibe">The Vibe</a>
           <a href="#menu">Menu &amp; Sauces</a>
           <a href="#nights">Nights &amp; Community</a>
+          <a href="#gallery">Real Photos</a>
           <a href="#visit">Hours &amp; Directions</a>
         </nav>
         <div class="mobile-nav-actions">
@@ -179,15 +181,23 @@
       <div class="container">
         <div class="vibe-grid">
           <div class="vibe-photo-wrap reveal">
-            <div class="vibe-photo">
-              <img
-                src="assets/wings-spread.jpg"
-                alt="Crispy honey hot and lemon pepper wings with seasoned fries, fried pickles, and house dipping sauces"
-              />
+            <div class="vibe-photo-pair">
+              <div class="vibe-photo">
+                <img
+                  src="assets/gallery/real-wings.jpg"
+                  alt="Real Jupiter Rings wings tossed in signature sauce with seasoned crinkle fries and ranch"
+                />
+              </div>
+              <div class="vibe-photo vibe-photo--offset">
+                <img
+                  src="assets/gallery/pool-table.jpg"
+                  alt="Guest lining up a shot on the pool table inside Jupiter Rings Lounge and Grill in Avondale"
+                />
+              </div>
             </div>
             <div class="vibe-caption">
-              <span>Signature wings tossed to order · 11 sauces</span>
-              <span>Lunch · Dinner · Late Night</span>
+              <span>Real wings out the kitchen &amp; pool nights in Avondale</span>
+              <span><a href="#gallery" style="color: var(--gold-bright); text-decoration: underline;">See all 13 photos</a></span>
             </div>
           </div>
 
@@ -601,6 +611,222 @@
       </div>
     </section>
 
+    <!-- Inside the Spot: Real Photos & Community Gallery (All 13 Real Photos) -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="gallery-head reveal">
+          <div>
+            <span class="eyebrow">Real Photos · Inside the Spot</span>
+            <h2 class="section-title">Real Nights. Real Plates. Real People.</h2>
+            <p class="section-lead">
+              Tap any photo to open it full screen—from packed karaoke nights and pool games to hot wings and burgers straight out of our Avondale kitchen.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-tabs" role="tablist" aria-label="Photo Gallery Categories" id="gallery-tabs">
+          <button type="button" class="gallery-tab is-active" role="tab" aria-selected="true" data-gallery-filter="all">All Photos (13)</button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-filter="crowd">Crowd &amp; Vibes (7)</button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-filter="space">Space &amp; Games (4)</button>
+          <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery-filter="food">Food &amp; Grill (2)</button>
+        </div>
+
+        <!-- Featured Landscape Community Crew Photo (#1 of 13) -->
+        <article class="gallery-feature reveal" data-gallery-item data-gallery-cat="crowd">
+          <button
+            type="button"
+            class="gallery-feature-btn"
+            data-lightbox-trigger
+            data-src="assets/gallery/community-crew.jpg"
+            data-caption="The West Valley family gathered by the pool table at Jupiter Rings Lounge &amp; Grill"
+            aria-label="View full photo: The West Valley family gathered by the pool table"
+          >
+            <img
+              src="assets/gallery/community-crew.jpg"
+              alt="Group of smiling West Valley friends and regulars posing together beside the pool table at Jupiter Rings Lounge and Grill"
+            />
+          </button>
+          <div class="gallery-feature-copy">
+            <span class="eyebrow" style="margin-bottom: 0.5rem;">West Valley Family</span>
+            <h3>Where Everybody Pulls Up &amp; Feels Right at Home</h3>
+            <p>
+              Real neighborhood energy—familiar faces, new connections, pool tables rolling, drinks pouring, and good music all night long on Van Buren.
+            </p>
+            <div>
+              <button
+                type="button"
+                class="btn btn--ghost btn--sm"
+                data-lightbox-trigger
+                data-src="assets/gallery/community-crew.jpg"
+                data-caption="The West Valley family gathered by the pool table at Jupiter Rings Lounge &amp; Grill"
+              >
+                Open Photo Full Screen
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Balanced 4x3 Portrait Photo Grid (#2 through #13) -->
+        <div class="gallery-grid" id="gallery-grid">
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/packed-bar.jpg"
+            data-caption="Packed bar, cold drinks flowing, and karaoke screens lit up"
+          >
+            <img src="assets/gallery/packed-bar.jpg" alt="Packed wooden bar counter with guests enjoying drinks and Karaoke Night screens in the background" />
+            <span class="gallery-card-cap">Packed Bar &amp; Karaoke Night</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="food"
+            data-lightbox-trigger
+            data-src="assets/gallery/real-wings.jpg"
+            data-caption="Signature wings, seasoned crinkle fries, and cool ranch straight out of the kitchen"
+          >
+            <img src="assets/gallery/real-wings.jpg" alt="Basket of glistening glazed Jupiter Rings chicken wings with seasoned crinkle fries and ranch cup" />
+            <span class="gallery-card-cap">Signature Wings &amp; Crinkle Fries</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="food"
+            data-lightbox-trigger
+            data-src="assets/gallery/real-burger.jpg"
+            data-caption="Juicy double cheeseburger with seasoned crinkle fries off the grill"
+          >
+            <img src="assets/gallery/real-burger.jpg" alt="Stacked double cheeseburger served hot in a basket with seasoned crinkle fries" />
+            <span class="gallery-card-cap">Double Cheeseburger Basket</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="space"
+            data-lightbox-trigger
+            data-src="assets/gallery/pool-table.jpg"
+            data-caption="Lining up a shot on the green-felt pool table under warm lounge lights"
+          >
+            <img src="assets/gallery/pool-table.jpg" alt="Guest lining up a billiards shot on the green-felt pool table inside Jupiter Rings" />
+            <span class="gallery-card-cap">Pool Table Nights</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/banner-vibe.jpg"
+            data-caption="Relaxed evening vibes beneath the signature Jupiter Rings Lounge &amp; Grill banner"
+          >
+            <img src="assets/gallery/banner-vibe.jpg" alt="Smiling guest seated beneath the gold-and-black Jupiter Rings Lounge and Grill wall banner" />
+            <span class="gallery-card-cap">Under the Jupiter Rings Banner</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/friends-banner.jpg"
+            data-caption="Friends smiling beneath the Jupiter Rings emblem before the night kicks off"
+          >
+            <img src="assets/gallery/friends-banner.jpg" alt="Two smiling friends posing in front of the large Jupiter Rings Lounge and Grill emblem banner" />
+            <span class="gallery-card-cap">Good Company on Van Buren</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/karaoke-crowd.jpg"
+            data-caption="Wednesday &amp; Thursday Karaoke Night tables full of laughter and music"
+          >
+            <img src="assets/gallery/karaoke-crowd.jpg" alt="Evening crowd seated at wooden tables enjoying Karaoke Night inside Jupiter Rings" />
+            <span class="gallery-card-cap">Karaoke Night Crowd</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="space"
+            data-lightbox-trigger
+            data-src="assets/gallery/gameday-bar.jpg"
+            data-caption="Catch the big game over emerald bar lights and warm Edison bulbs"
+          >
+            <img src="assets/gallery/gameday-bar.jpg" alt="Dark moody view of the emerald-lit bar with live NBA basketball playing on the wall-mounted TV" />
+            <span class="gallery-card-cap">Game Night at the Bar</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/table-celebration.jpg"
+            data-caption="Celebrating birthdays and special nights with flowers, drinks, and good energy"
+          >
+            <img src="assets/gallery/table-celebration.jpg" alt="Couple smiling and celebrating at a candlelit wooden high-top table with flowers" />
+            <span class="gallery-card-cap">Birthdays &amp; Celebrations</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="crowd"
+            data-lightbox-trigger
+            data-src="assets/gallery/bar-crew.jpg"
+            data-caption="Cold buckets, conversation, and laid-back regulars along the main bar"
+          >
+            <img src="assets/gallery/bar-crew.jpg" alt="Guests socializing over drinks and beer buckets along the main wooden bar counter" />
+            <span class="gallery-card-cap">Easy Nights at the Bar</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="space"
+            data-lightbox-trigger
+            data-src="assets/gallery/hightop-seating.jpg"
+            data-caption="Warm pendant lighting and wooden high-top seating built for unhurried hangs"
+          >
+            <img src="assets/gallery/hightop-seating.jpg" alt="Wooden round high-top table with black chairs under a geometric warm Edison pendant light" />
+            <span class="gallery-card-cap">Laid-Back High-Top Seating</span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            data-gallery-item
+            data-gallery-cat="space"
+            data-lightbox-trigger
+            data-src="assets/gallery/merch-shirt.jpg"
+            data-caption="Repping the official Lito's Jupiter Rings Lounge &amp; Grill Avondale tee"
+          >
+            <img src="assets/gallery/merch-shirt.jpg" alt="Black t-shirt featuring the gold-and-red Lito's Jupiter Rings Lounge and Grill Avondale logo" />
+            <span class="gallery-card-cap">Official Jupiter Rings Gear</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- Honest Google Rating Band -->
     <section class="rating-band" aria-label="Google Rating">
       <div class="container">
@@ -770,7 +996,8 @@
           <a href="#vibe">The Vibe</a>
           <a href="#menu">Menu</a>
           <a href="#nights">Nights</a>
-          <a href="#visit">Hours &amp; Visit</a>
+          <a href="#gallery">Photos</a>
+          <a href="#visit">Visit</a>
           <a href="https://www.facebook.com/Jupiterringsavondale/" target="_blank" rel="noopener noreferrer">Facebook</a>
           <a href="mailto:bookyourazevent@gmail.com">Book an Event</a>
         </div>
@@ -782,6 +1009,24 @@
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox Photo Viewer -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Viewer" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-top">
+        <span id="lightbox-counter">1 / 13</span>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-nav">
+        <button type="button" class="btn btn--ghost btn--sm" id="lightbox-prev" aria-label="Previous photo">&larr; Prev</button>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <button type="button" class="btn btn--ghost btn--sm" id="lightbox-next" aria-label="Next photo">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Group Table / Private Event Inquiry Modal -->
   <div class="modal-backdrop" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-modal-title" aria-hidden="true">
