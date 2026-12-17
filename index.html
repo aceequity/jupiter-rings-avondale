@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JUPITER RINGS Lounge &amp; Grill of Avondale | Good Food &amp; Great Vibes</title>
+  <meta
+    name="description"
+    content="JUPITER RINGS Lounge &amp; Grill in Avondale, AZ — where the art of mixology meets a chill ambiance. Signature wings, crispy fried catfish, smash burgers, Wed &amp; Thu karaoke, West Valley First Fridays, pool, dominoes, and late-night vibes until 2 AM."
+  />
+  <meta property="og:title" content="JUPITER RINGS Lounge &amp; Grill of Avondale" />
+  <meta
+    property="og:description"
+    content="Where the art of mixology meets a chill ambiance in Avondale, AZ. Wings, catfish, burgers, Wed &amp; Thu Karaoke, West Valley First Fridays, pool tables, and open late Thu–Sat until 2 AM."
+  />
+  <meta property="og:type" content="restaurant" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none'%3E%3Crect width='44' height='44' rx='10' fill='%23110D0B'/%3E%3Ccircle cx='22' cy='22' r='10' fill='%23D99B38' fill-opacity='0.2' stroke='%23D99B38' stroke-width='2'/%3E%3Cellipse cx='22' cy='22' rx='18' ry='7' transform='rotate(-24 22 22)' stroke='%23EBB459' stroke-width='2'/%3E%3Ccircle cx='22' cy='22' r='3' fill='%23D99B38'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarOrPub",
+      "name": "JUPITER RINGS Lounge and Grill of Avondale",
+      "servesCuisine": ["American", "Wings", "Southern", "Seafood", "Burgers"],
+      "telephone": "+1-623-396-9985",
+      "email": "bookyourazevent@gmail.com",
+      "sameAs": ["https://www.facebook.com/Jupiterringsavondale/"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "965 E Van Buren St Suite #123",
+        "addressLocality": "Avondale",
+        "addressRegion": "AZ",
+        "postalCode": "85323",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.4488685,
+        "longitude": -112.3375698
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "39"
+      },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday"], "opens": "12:00", "closes": "00:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "11:00", "closes": "00:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "02:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "11:00", "closes": "02:00" }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Jupiter Rings Lounge and Grill Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="22" cy="22" r="10.5" fill="#D99B38" fill-opacity="0.16" stroke="#D99B38" stroke-width="1.6" />
+          <ellipse cx="22" cy="22" rx="19" ry="7.2" transform="rotate(-24 22 22)" stroke="#EBB459" stroke-width="1.6" />
+          <circle cx="22" cy="22" r="3" fill="#D99B38" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">JUPITER RINGS</span>
+          <span class="brand-sub">Lounge &amp; Grill · Avondale</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#vibe">The Vibe</a>
+        <a href="#menu">Menu</a>
+        <a href="#nights">Nights &amp; Events</a>
+        <a href="#visit">Hours &amp; Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="live-status" id="header-live-status" aria-live="polite">
+          <span class="status-dot" id="header-status-dot"></span>
+          <span id="header-status-text">Checking hours...</span>
+        </span>
+        <a href="tel:+16233969985" class="btn btn--primary btn--sm" id="header-call-btn">Call (623) 396-9985</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle Menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="container">
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+          <a href="#vibe">The Vibe</a>
+          <a href="#menu">Menu &amp; Sauces</a>
+          <a href="#nights">Nights &amp; Community</a>
+          <a href="#visit">Hours &amp; Directions</a>
+        </nav>
+        <div class="mobile-nav-actions">
+          <a href="tel:+16233969985" class="btn btn--primary btn--sm">Call (623) 396-9985</a>
+          <button type="button" class="btn btn--ghost btn--sm" data-open-inquiry>Plan a Group Table</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-media">
+        <img
+          src="assets/hero-lounge.jpg"
+          alt="Warm dimly lit lounge interior with leather booths, amber pendant lights, and friends enjoying drinks and conversation"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">Avondale, Arizona · 965 E Van Buren St, Suite #123</span>
+          <h1 class="hero-title">Good Food.<br />Great Vibes.<br /><em>Your West Valley Spot.</em></h1>
+          <p class="hero-lead">
+            Where the art of mixology meets a chill ambiance. Pull up for lunch, dinner, or late-night—crispy wings, golden fried catfish, smash burgers, pool tables, good drinks, and grown neighborhood energy.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn--primary" id="hero-menu-btn">Explore the Menu</a>
+            <a
+              href="https://www.google.com/maps/place/JUPITER+RINGS+Lounge+and+Grill+of+Avondale/@33.4488685,-112.3375698,17z"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+              id="hero-directions-btn"
+            >
+              Get Directions
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-facts">
+          <div>
+            <span class="fact-label">Community Rated</span>
+            <span class="fact-value">4.8 ★ on Google (39 Reviews)</span>
+          </div>
+          <div>
+            <span class="fact-label">Late-Night Lounge</span>
+            <span class="fact-value">Open Until 2 AM · Thu – Sat</span>
+          </div>
+          <div>
+            <span class="fact-label">Weekly Energy</span>
+            <span class="fact-value">Wed &amp; Thu Karaoke · First Fridays</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Vibe / Story -->
+    <section class="section" id="vibe">
+      <div class="container">
+        <div class="vibe-grid">
+          <div class="vibe-photo-wrap reveal">
+            <div class="vibe-photo">
+              <img
+                src="assets/wings-spread.jpg"
+                alt="Crispy honey hot and lemon pepper wings with seasoned fries, fried pickles, and house dipping sauces"
+              />
+            </div>
+            <div class="vibe-caption">
+              <span>Signature wings tossed to order · 11 sauces</span>
+              <span>Lunch · Dinner · Late Night</span>
+            </div>
+          </div>
+
+          <div class="vibe-copy reveal">
+            <span class="eyebrow">The Vibe</span>
+            <h2 class="section-title">No dress-code stress. Just soul, flavor, and good people.</h2>
+            <p>
+              Born out of Phoenix's own sweet-and-spicy Jupiter Rings wing sauce roots, our Avondale lounge and grill brings together the art of mixology and an easygoing neighborhood vibe—a grown, welcoming West Valley spot where the music hits right, the wings come out hot, and you can actually hear your people laugh.
+            </p>
+            <p>
+              Slide through for lunch or dinner, shoot a game of pool or throw darts, pull up to the bar for the big game on our wall-to-wall TVs, grab the mic on Wednesday or Thursday night, or lock in with your crew until 2 AM on weekends.
+            </p>
+
+            <div class="pillars">
+              <div>
+                <h3 class="pillar-title">Hot Out the Kitchen</h3>
+                <p class="pillar-desc">Wings in 11 flavors, golden catfish, shrimp baskets, smash burgers, and table platters.</p>
+              </div>
+              <div>
+                <h3 class="pillar-title">Mixology &amp; Games</h3>
+                <p class="pillar-desc">Craft pours, cold drinks, pool tables, darts, TVs, and dominoes &amp; cards on game nights.</p>
+              </div>
+              <div>
+                <h3 class="pillar-title">Built for the Culture</h3>
+                <p class="pillar-desc">Wed &amp; Thu karaoke, West Valley First Fridays, live DJs, birthdays, and community mixers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Menu (Editorial Paper Section) -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header reveal">
+          <div>
+            <span class="eyebrow eyebrow--paper">The Grill</span>
+            <h2 class="section-title">Comfort Food, Done Proper.</h2>
+            <p class="section-lead">
+              Every wing basket and shrimp order comes with a side. Tap any category below—or build your 2-sauce wing combo before you pull up.
+            </p>
+          </div>
+          <a href="tel:+16233969985" class="btn btn--dark btn--sm">Order / Call Ahead · (623) 396-9985</a>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu Categories" id="menu-tabs">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-filter="all">Full Menu</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-filter="wings">Wings &amp; Sauces</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-filter="burgers">Burgers</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-filter="seafood">Catfish &amp; Shrimp</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-filter="sides">Sides &amp; Drinks</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-filter="platter">Jupiter Platter</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-groups">
+          <!-- Wings & Sauces -->
+          <article class="menu-group menu-group--wide" data-category="wings">
+            <div class="menu-group-head">
+              <h3 class="menu-group-title">Wings</h3>
+              <span class="menu-group-note">Served w/ 1 Side · Choose up to 2 Sauces</span>
+            </div>
+
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">6 pc Wings w/ Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$14.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">12 pc Wings w/ Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$21.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">20 pc Wings w/ Large Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$35.99</span>
+              </li>
+            </ul>
+
+            <div class="menu-subdivider">Wing Modifiers</div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">All Flats (6 pc)</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">+$2.00</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">All Flats (12 pc)</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">+$4.00</span>
+              </li>
+            </ul>
+
+            <!-- Interactive 2-Sauce Picker -->
+            <div class="sauce-bar" aria-label="Interactive wing sauce selector">
+              <div class="sauce-bar-head">
+                <span class="sauce-bar-title">Sauces — Pick Your 2</span>
+                <div class="sauce-selection">
+                  <span id="sauce-status">Tap up to 2 flavors to build your combo</span>
+                  <button type="button" class="sauce-clear" id="sauce-clear-btn">Clear</button>
+                </div>
+              </div>
+              <div class="sauce-grid" id="sauce-grid">
+                <button type="button" class="sauce-btn" data-sauce="Honey Hot">Honey Hot <span class="heat-tag">Sweet Heat</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Lemon Pepper">Lemon Pepper</button>
+                <button type="button" class="sauce-btn" data-sauce="Ranch Lemon Pepper">Ranch Lemon Pepper</button>
+                <button type="button" class="sauce-btn" data-sauce="Garlic Parm">Garlic Parm</button>
+                <button type="button" class="sauce-btn" data-sauce="Sweet Teriyaki">Sweet Teriyaki</button>
+                <button type="button" class="sauce-btn" data-sauce="Mango Habanero">Mango Habanero <span class="heat-tag">Hot</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Fire Sauce Medium">Fire Sauce Medium <span class="heat-tag">Med</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Fire Sauce Hot">Fire Sauce Hot <span class="heat-tag">Hot</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Buffalo Medium">Buffalo Medium <span class="heat-tag">Med</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Buffalo Hot">Buffalo Hot <span class="heat-tag">Hot</span></button>
+                <button type="button" class="sauce-btn" data-sauce="Blue Cheese">Blue Cheese</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fish -->
+          <article class="menu-group" data-category="seafood">
+            <div class="menu-group-head">
+              <h3 class="menu-group-title">Catfish</h3>
+              <span class="menu-group-note">Golden Fried</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">Catfish Sandwich</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$14.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">Catfish Nuggets (Small)</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$14.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">Catfish Nuggets (Large)</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$17.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">2 pc Catfish</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$19.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">2 pc Catfish w/ Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$23.99</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Shrimp -->
+          <article class="menu-group" data-category="seafood">
+            <div class="menu-group-head">
+              <h3 class="menu-group-title">Shrimp</h3>
+              <span class="menu-group-note">With 1 Side</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">7 pc Shrimp w/ Fries</div>
+                  <div class="menu-item-sub">Crispy golden shrimp served hot with fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$16.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">14 pc Shrimp w/ Fries</div>
+                  <div class="menu-item-sub">Double order built to satisfy or share</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$25.99</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Burgers -->
+          <article class="menu-group" data-category="burgers">
+            <div class="menu-group-head">
+              <h3 class="menu-group-title">Burgers</h3>
+              <span class="menu-group-note">Off the Grill</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">Single Burger w/ Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$14.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">Double Burger w/ Fries</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$17.99</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-name">The Jupiter Burger</div>
+                  <div class="menu-item-sub">Our signature house-stacked lounge burger</div>
+                </div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$19.50</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Sides & Drinks -->
+          <article class="menu-group" data-category="sides">
+            <div class="menu-group-head">
+              <h3 class="menu-group-title">Sides &amp; Beverages</h3>
+              <span class="menu-group-note">Add-Ons</span>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-info"><div class="menu-item-name">Fries</div></div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$5.00</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info"><div class="menu-item-name">Onion Rings</div></div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$5.00</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info"><div class="menu-item-name">Fried Pickles</div></div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$4.00</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info"><div class="menu-item-name">Coleslaw</div></div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$4.00</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-info"><div class="menu-item-name">Soda</div></div>
+                <span class="menu-item-dots" aria-hidden="true"></span>
+                <span class="menu-item-price">$3.00</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Featured Signature Platter -->
+        <article class="platter-feature reveal" data-category="platter">
+          <div class="platter-body">
+            <span class="eyebrow">For the Whole Table</span>
+            <div class="platter-price-row">
+              <h3 class="platter-title">The Jupiter Platter</h3>
+              <span class="platter-price">$105</span>
+            </div>
+            <p class="platter-desc">
+              Rolling deep for a birthday, watch party, or Friday night catch-up? Put this right in the middle of the booth and let everybody eat.
+            </p>
+            <ul class="platter-includes">
+              <li>12 Signature Wings</li>
+              <li>4 Catfish Fillets</li>
+              <li>6 Smash Burger Sliders</li>
+              <li>6 Crispy Shrimp</li>
+              <li>Seasoned Fries</li>
+              <li>Fried Pickles</li>
+            </ul>
+            <div>
+              <button type="button" class="btn btn--primary btn--sm" data-open-inquiry data-preset="Platter &amp; Group Table">
+                Reserve a Table for the Crew
+              </button>
+            </div>
+          </div>
+          <div class="platter-photo">
+            <img
+              src="assets/catfish-burger.jpg"
+              alt="Golden crispy fried catfish basket alongside a juicy double smash burger and onion rings on a dark wood bar"
+            />
+          </div>
+        </article>
+
+        <div class="bar-note">
+          <span><strong>At the Bar:</strong> Full lounge pours, cocktails, and cold drinks served nightly—ask your bartender for tonight's drink specials.</span>
+          <span>Prices subject to change in-lounge</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Nights & Community Events -->
+    <section class="section" id="nights">
+      <div class="container">
+        <div class="reveal" style="margin-bottom: 2rem;">
+          <span class="eyebrow">Nights &amp; Community</span>
+          <h2 class="section-title">More Than a Grill. A Real Meeting Spot.</h2>
+          <p class="section-lead">
+            From back-to-back karaoke nights and West Valley First Fridays to live house DJs, dominoes, pool, and curated Black community mixers—something good is always happening on Van Buren.
+          </p>
+        </div>
+
+        <div class="nights-banner reveal">
+          <img
+            src="assets/lounge-vibe.jpg"
+            alt="Friends laughing and toasting drinks over wings and sliders inside a warm neighborhood lounge"
+          />
+          <div class="nights-banner-overlay">
+            <div class="nights-banner-caption">
+              <h3>Pull Up With Your People</h3>
+              <p>Singalongs, dominoes &amp; cards, live DJs, birthdays, or a spontaneous Thursday link—good energy only.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="nights-grid">
+          <article class="night-card reveal">
+            <div>
+              <div class="night-when">Every Wednesday · 7:00 PM – 11:00 PM</div>
+              <h3>Wednesday Night Karaoke</h3>
+              <p>
+                Hosted by <strong>KJ Too Tall Tom</strong> (Too Tall Audio Entertainment). Bring your voice, your hype crew, or just enjoy the show with hot wings and a cold drink.
+              </p>
+            </div>
+            <div class="night-meta">All vibes welcome · Kitchen &amp; bar open</div>
+          </article>
+
+          <article class="night-card reveal">
+            <div>
+              <div class="night-when">Every Thursday · 7:00 PM – 11:00 PM</div>
+              <h3>Thursday Night Karaoke</h3>
+              <p>
+                Featuring <strong>DJ Mickey Money</strong> on the mic. Good food, good drinks, and a great midweek warm-up before the weekend—plus the lounge stays open until 2 AM.
+              </p>
+            </div>
+            <div class="night-meta">Lounge open until 2:00 AM Thursdays</div>
+          </article>
+
+          <article class="night-card reveal">
+            <div>
+              <div class="night-when">Every First Friday · All Night</div>
+              <h3>West Valley First Fridays</h3>
+              <p>
+                Bring your best game. <strong>Live DJs, singalongs all night, drink specials, dominoes, cards, and games</strong>—the grown West Valley Friday kickback done right.
+              </p>
+            </div>
+            <div class="night-meta">Pool tables · Darts · Dominoes &amp; Cards</div>
+          </article>
+
+          <article class="night-card reveal">
+            <div>
+              <div class="night-when">Weekends &amp; Special Nights · Open Until 2 AM</div>
+              <h3>Live DJs, Birthdays &amp; Community Mixers</h3>
+              <p>
+                Catch West Valley MKE House DJs like <strong>Core DJ LA</strong> &amp; <strong>DJ Ryde</strong> live in the mix, community events like <em>"The Link Up" Black Speed Dating ("For Us, By Us")</em>, and milestone birthday celebrations.
+              </p>
+            </div>
+            <div class="night-meta">
+              <a
+                href="https://www.facebook.com/Jupiterringsavondale/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color: var(--gold-bright); text-decoration: underline;"
+              >
+                Check this week's flyers on Facebook &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="host-cta-strip reveal">
+          <div>
+            <h3>Planning a Birthday, Watch Party, or Community Mixer?</h3>
+            <p>Email <a href="mailto:bookyourazevent@gmail.com" style="color: var(--gold-bright); text-decoration: underline;">bookyourazevent@gmail.com</a> or prepare your group request right here.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <button type="button" class="btn btn--primary" id="open-inquiry-btn" data-open-inquiry>
+              Plan a Group Table or Event
+            </button>
+            <a
+              href="https://www.facebook.com/Jupiterringsavondale/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+              id="facebook-flyers-btn"
+            >
+              Follow on Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Google Rating Band -->
+    <section class="rating-band" aria-label="Google Rating">
+      <div class="container">
+        <div class="rating-grid reveal">
+          <div class="rating-score">
+            <span class="rating-number">4.8</span>
+            <span class="rating-stars" aria-label="4.8 out of 5 stars">★★★★★</span>
+            <span class="rating-count">39 Google Reviews</span>
+          </div>
+          <div class="rating-copy">
+            <h2>Backed by Avondale &amp; West Valley Regulars</h2>
+            <p>
+              Don't just take our word for it—check out what guests are saying on Google about our wings, crispy catfish, laid-back lounge vibe, and welcoming service.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://www.google.com/maps/place/JUPITER+RINGS+Lounge+and+Grill+of+Avondale/@33.4488685,-112.3375698,17z"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+              id="google-reviews-btn"
+            >
+              Read Reviews on Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Us / Hours & Location -->
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="reveal" style="margin-bottom: 2.25rem;">
+          <span class="eyebrow">Visit Us</span>
+          <h2 class="section-title">Pull Up to Van Buren.</h2>
+          <p class="section-lead">
+            Easy West Valley access right off E Van Buren St in Avondale, minutes from I-10 and Dysart Rd.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <!-- Hours Card -->
+          <div class="hours-card reveal">
+            <div class="hours-card-head">
+              <h3>Hours of Operation</h3>
+              <span class="live-status" id="hours-live-status">
+                <span class="status-dot" id="hours-status-dot"></span>
+                <span id="hours-status-text">Avondale Time</span>
+              </span>
+            </div>
+
+            <table class="hours-table" aria-label="Weekly Hours">
+              <tbody id="hours-tbody">
+                <tr data-day="1"><td>Monday</td><td>12:00 PM – 12:00 AM</td></tr>
+                <tr data-day="2"><td>Tuesday</td><td>11:00 AM – 12:00 AM</td></tr>
+                <tr data-day="3"><td>Wednesday</td><td>12:00 PM – 12:00 AM</td></tr>
+                <tr data-day="4"><td>Thursday</td><td>12:00 PM – 2:00 AM</td></tr>
+                <tr data-day="5"><td>Friday</td><td>11:00 AM – 2:00 AM</td></tr>
+                <tr data-day="6"><td>Saturday</td><td>11:00 AM – 2:00 AM</td></tr>
+                <tr data-day="0"><td>Sunday</td><td>12:00 PM – 12:00 AM</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Location & Stylized Avondale Map Card -->
+          <div class="location-card reveal">
+            <div class="map-visual" role="img" aria-label="Stylized map showing Jupiter Rings Lounge and Grill at 965 E Van Buren St near N Dysart Rd in Avondale, AZ">
+              <svg viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="360" fill="#17120F" />
+                <!-- Subtle neighborhood blocks -->
+                <rect x="40" y="34" width="145" height="92" rx="4" fill="#201915" />
+                <rect x="210" y="34" width="180" height="92" rx="4" fill="#201915" />
+                <rect x="415" y="34" width="185" height="92" rx="4" fill="#201915" />
+                <rect x="40" y="218" width="145" height="106" rx="4" fill="#201915" />
+                <rect x="210" y="218" width="180" height="106" rx="4" fill="#221A15" />
+                <rect x="415" y="218" width="185" height="106" rx="4" fill="#201915" />
+
+                <!-- I-10 Corridor hint -->
+                <path d="M0 78 H640" stroke="#2D231C" stroke-width="10" />
+                <text x="536" y="70" fill="#8B7B6B" font-family="sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">I-10 CORRIDOR</text>
+
+                <!-- Cross Streets -->
+                <path d="M196 0 V360" stroke="#2B221C" stroke-width="14" />
+                <path d="M402 0 V360" stroke="#251D18" stroke-width="10" />
+
+                <!-- Main Artery: E Van Buren St -->
+                <path d="M0 174 H640" stroke="#3A2D23" stroke-width="22" />
+                <path d="M0 174 H640" stroke="#D99B38" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 8" />
+
+                <!-- Street Labels -->
+                <text x="58" y="178" fill="#CBBCA9" font-family="sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">E VAN BUREN ST</text>
+                <text x="454" y="178" fill="#CBBCA9" font-family="sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">AVONDALE, AZ</text>
+                <text x="186" y="314" transform="rotate(-90 186 314)" fill="#8B7B6B" font-family="sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">N DYSART RD</text>
+
+                <!-- Pin Marker -->
+                <circle cx="322" cy="174" r="34" fill="#D99B38" fill-opacity="0.14" />
+                <circle cx="322" cy="174" r="14" fill="#D99B38" />
+                <circle cx="322" cy="174" r="5" fill="#17120F" />
+
+                <!-- Venue Callout Tag -->
+                <rect x="220" y="106" width="204" height="44" rx="8" fill="#110D0B" stroke="#D99B38" stroke-width="1.2" />
+                <text x="322" y="126" text-anchor="middle" fill="#F6EFE6" font-family="Georgia, serif" font-size="13" font-weight="700">JUPITER RINGS</text>
+                <text x="322" y="142" text-anchor="middle" fill="#D99B38" font-family="sans-serif" font-size="10.5" font-weight="600">965 E Van Buren St · #123</text>
+              </svg>
+            </div>
+
+            <div class="location-details">
+              <div class="location-row">
+                <div class="location-label">Address</div>
+                <div class="location-value">965 E Van Buren St, Suite #123<br />Avondale, AZ 85323</div>
+              </div>
+              <div class="location-row">
+                <div class="location-label">Phone &amp; Bookings</div>
+                <div class="location-value">
+                  <a href="tel:+16233969985">(623) 396-9985</a> &nbsp;·&nbsp; Events: <a href="tel:+16027894340">(602) 789-4340</a><br />
+                  <a href="mailto:bookyourazevent@gmail.com" style="font-size: 0.92rem; color: var(--gold-bright);">bookyourazevent@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="location-actions">
+                <a
+                  href="https://www.google.com/maps/place/JUPITER+RINGS+Lounge+and+Grill+of+Avondale/@33.4488685,-112.3375698,17z"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                  id="open-maps-btn"
+                >
+                  Open in Google Maps
+                </a>
+                <button type="button" class="btn btn--ghost btn--sm" id="copy-address-btn">
+                  Copy Address
+                </button>
+                <a
+                  href="https://www.facebook.com/Jupiterringsavondale/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--ghost btn--sm"
+                >
+                  Facebook Page
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="22" cy="22" r="10.5" fill="#D99B38" fill-opacity="0.16" stroke="#D99B38" stroke-width="1.6" />
+            <ellipse cx="22" cy="22" rx="19" ry="7.2" transform="rotate(-24 22 22)" stroke="#EBB459" stroke-width="1.6" />
+            <circle cx="22" cy="22" r="3" fill="#D99B38" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">JUPITER RINGS</span>
+            <span class="brand-sub">Lounge &amp; Grill · Avondale, AZ</span>
+          </span>
+        </a>
+
+        <div class="footer-links">
+          <a href="#vibe">The Vibe</a>
+          <a href="#menu">Menu</a>
+          <a href="#nights">Nights</a>
+          <a href="#visit">Hours &amp; Visit</a>
+          <a href="https://www.facebook.com/Jupiterringsavondale/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="mailto:bookyourazevent@gmail.com">Book an Event</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>965 E Van Buren St, Suite #123, Avondale, AZ 85323 · (623) 396-9985</span>
+        <span>&copy; <span id="footer-year">2026</span> JUPITER RINGS Lounge &amp; Grill of Avondale</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Group Table / Private Event Inquiry Modal -->
+  <div class="modal-backdrop" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-modal-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.35rem;">Group &amp; Event Planning</span>
+          <h3 id="inquiry-modal-title">Plan Your Night at Jupiter Rings</h3>
+        </div>
+        <button type="button" class="modal-close" id="inquiry-close-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <form id="inquiry-form">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="inq-name">Your Name</label>
+            <input id="inq-name" name="name" type="text" placeholder="Jordan" required />
+          </div>
+          <div class="form-field">
+            <label for="inq-guests">Party Size</label>
+            <select id="inq-guests" name="guests">
+              <option value="4–6 guests">4–6 guests</option>
+              <option value="7–12 guests">7–12 guests</option>
+              <option value="13–25 guests">13–25 guests</option>
+              <option value="25+ / Private Mixer">25+ / Private Mixer</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="inq-occasion">Occasion</label>
+            <select id="inq-occasion" name="occasion">
+              <option value="Chill Night / Booth">Chill Night / Booth</option>
+              <option value="Birthday Celebration">Birthday Celebration</option>
+              <option value="First Friday / Karaoke Crew">First Friday / Karaoke Crew</option>
+              <option value="Community Mixer / Pop-Up">Community Mixer / Pop-Up</option>
+              <option value="Platter &amp; Group Table">Platter &amp; Group Table</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="inq-date">Preferred Day / Time</label>
+            <input id="inq-date" name="date" type="text" placeholder="e.g. First Friday around 8 PM" required />
+          </div>
+          <div class="form-field form-field--full">
+            <label for="inq-notes">Notes (Jupiter Platter, wing sauces, setup requests)</label>
+            <textarea id="inq-notes" name="notes" placeholder="Let us know if you're thinking about a Jupiter Platter or celebrating something special..."></textarea>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn--primary btn--sm">Prepare Request Summary</button>
+          <a href="tel:+16027894340" class="btn btn--ghost btn--sm">Events Line · (602) 789-4340</a>
+        </div>
+      </form>
+
+      <div class="inquiry-output" id="inquiry-output" aria-live="polite">
+        <strong>Ready to send to bookyourazevent@gmail.com:</strong>
+        <p id="inquiry-summary-text" style="margin: 0 0 0.85rem; white-space: pre-line;"></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+          <a href="mailto:bookyourazevent@gmail.com" class="btn btn--primary btn--sm" id="email-inquiry-btn">Send Email</a>
+          <button type="button" class="btn btn--ghost btn--sm" id="copy-inquiry-btn">Copy Summary</button>
+          <a href="tel:+16233969985" class="btn btn--ghost btn--sm">Call Lounge</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
